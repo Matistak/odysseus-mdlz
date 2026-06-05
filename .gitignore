@@ -51,6 +51,10 @@ Thumbs.db
 cache/
 output.txt.txt
 
+# Tauri
+src-tauri/target/
+src-tauri/gen/
+
 # Media (uploaded/generated)
 *.jpg
 *.jpeg
@@ -72,6 +76,9 @@ output.txt.txt
 !docs/**/*.jpg
 !docs/**/*.gif
 !docs/**/*.webp
+# Tauri icons
+!src-tauri/icons/*.png
+!src-tauri/icons/*.icns
 
 # Reports and temp files
 reports/
